@@ -11,13 +11,6 @@ pipeline {
         checkout scm
     }
 }
-stage('Build Backend') {
-    steps {
-        dir('backend') {
-            sh 'mvn clean package -DskipTests'
-        }
-    }
-}
 
         // --- NOUVEAUX STAGES À AJOUTER ---
 
